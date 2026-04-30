@@ -1,7 +1,11 @@
 {
-    "kty": "RSA",
-    "e": "AQAB",
-    "kid": "kapture-epic-test-app-1",
-    "alg": "RS384",
-    "n": "rPOB-KfhnzwFu6KQGELzX8eho-WxZBpnpttUqinv3K4Yo8eBt2M8MHOolSaTqKAZuesvnnxHyLxhqWSJB5TLhgclobLsS2mKtmM-vqOjHUydnl3XZ1QseIXhnXzeCIGm1aicbFkAOgVjcSuTbYO77R54ci8WAqwq4tMOzE0PS52OsHiXVoZh1PmklrOCyXEF0XB5r773RDlEDUWXehqK4AWB8vih9adLotBaoBpJgza-Tu7nu1f-RW4fdzD_yLBzM5juNwmrKclo2nca0MsVJD1Mzho0Z4W9mY5XD5qWBScKaMD2vwqZHgNTNalVU-reTjW3Xtt7JLvFPTFB0rVL0Q"
+  "keys": [
+    {
+        "kty": "RSA",
+        "e": "AQAB",
+        "kid": "kapture-epic-test-app-1",
+        "alg": "RS384",
+        "n": "rPOB-KfhnzwFu6KQGELzX8eho-WxZBpnpttUqinv3K4Yo8eBt2M8MHOolSaTqKAZuesvnnxHyLxhqWSJB5TLhgclobLsS2mKtmM-vqOjHUydnl3XZ1QseIXhnXzeCIGm1aicbFkAOgVjcSuTbYO77R54ci8WAqwq4tMOzE0PS52OsHiXVoZh1PmklrOCyXEF0XB5r773RDlEDUWXehqK4AWB8vih9adLotBaoBpJgza-Tu7nu1f-RW4fdzD_yLBzM5juNwmrKclo2nca0MsVJD1Mzho0Z4W9mY5XD5qWBScKaMD2vwqZHgNTNalVU-reTjW3Xtt7JLvFPTFB0rVL0Q"
+    }
+  ]
 }
